@@ -1,0 +1,24 @@
+{
+  "documents": [
+    {
+      "id": 1,
+      "name": "GST Number",
+      "value": "gst"
+    },
+    {
+      "id": 2,
+      "name": "CIN Number",
+      "value": "cin"
+    },
+    {
+      "id": 3,
+      "name": "MSIN Number",
+      "value": "msin"
+    },
+    {
+      "id": 4,
+      "name": "Bank Account",
+      "value": "bank"
+    }
+  ]
+}

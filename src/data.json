@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "Submitted",
+    "date": "15 Feb, 2026",
+    "instrument": "HPLC - 1",
+    "instrumentId": "CP18T3",
+    "status": "Waiting For Approval",
+    "button": "View Report",
+    "type": "submitted"
+  },
+  {
+    "id": 2,
+    "title": "Reviewed",
+    "date": "15 Feb, 2026",
+    "instrument": "HPLC - 1",
+    "instrumentId": "CP18T3",
+    "status": "Rejected",
+    "button": "Rejected",
+    "issues": "lacus urna tempor enim. placerat vitae nec non vitae commodo sollicitudin. non odio vitae enim. ex sodales. ex porta lib.",
+    "type": "rejected"
+  },
+  {
+    "id": 3,
+    "title": "Submitted",
+    "date": "15 Feb, 2026",
+    "instrument": "HPLC - 1",
+    "instrumentId": "CP18T3",
+    "status": "Waiting For Approval",
+    "button": "View Report",
+    "type": "submitted"
+  },
+  {
+    "id": 4,
+    "title": "Reviewed",
+    "date": "15 Feb, 2026",
+    "instrument": "HPLC - 1",
+    "instrumentId": "CP18T3",
+    "status": "Rejected",
+    "button": "Rejected",
+    "issues": "lacus urna tempor enim. placerat vitae nec non vitae commodo sollicitudin. non odio vitae enim. ex sodales. ex porta lib.",
+    "type": "rejected"
+  }
+]

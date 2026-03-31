@@ -1,0 +1,18 @@
+<svg width="440" height="417" viewBox="0 0 440 417" fill="none" xmlns="http://www.w3.org/2000/svg">
+<ellipse cx="345.5" cy="177.5" rx="230.5" ry="239.5" fill="url(#paint0_linear_2312_8187)" fill-opacity="0.6"/>
+<ellipse cx="80" cy="117.5" rx="190" ry="197.5" fill="url(#paint1_linear_2312_8187)"/>
+<defs>
+<linearGradient id="paint0_linear_2312_8187" x1="345.5" y1="-62" x2="345.5" y2="417" gradientUnits="userSpaceOnUse">
+<stop stop-color="#3DAC78"/>
+<stop offset="0.5" stop-color="#74C69D"/>
+<stop offset="0.75" stop-color="#95D5B2"/>
+<stop offset="1" stop-color="#2D504A"/>
+</linearGradient>
+<linearGradient id="paint1_linear_2312_8187" x1="80" y1="-80" x2="80" y2="315" gradientUnits="userSpaceOnUse">
+<stop stop-color="#3DAC78"/>
+<stop offset="0.5" stop-color="#74C69D"/>
+<stop offset="0.75" stop-color="#95D5B2"/>
+<stop offset="1" stop-color="#2D504A"/>
+</linearGradient>
+</defs>
+</svg>

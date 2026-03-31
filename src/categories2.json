@@ -1,0 +1,40 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Financial Services",
+      "value": "Financial Services"
+
+    },
+    {
+      "id": 2,
+      "name": "Professional Services",
+      "value": "Professional Services"
+
+    },
+    {
+      "id": 3,
+      "name": "Logistics & Delivery",
+      "value": "Logistics & Delivery"
+
+    },
+    {
+      "id": 4,
+      "name": "Real Estate",
+      "value": "Real Estate"
+
+    },
+    {
+      "id": 5,
+      "name": "E-commerce & Marketplace",
+      "value": "E-commerce & Marketplace"
+
+    },
+    {
+      "id": 6,
+      "name": "Other",
+      "value": "Other"
+
+    }
+  ]
+}

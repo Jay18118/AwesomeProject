@@ -1,0 +1,52 @@
+{
+  "title": "Appointment Related FAQs",
+  "sections": [
+    {
+      "sectionTitle": "Verification Process",
+      "questions": [
+        {
+          "question": "How do I start a verification?",
+          "answer": "To start verification, go to the verification section, upload required documents, and submit your request.Verification usually takes 24 to 48 hours depending on document accuracy and system load"
+        },
+        {
+          "question": "How long does verification take?",
+          "answer": "Verification usually takes 24 to 48 hours depending on document accuracy and system load."
+        },
+        {
+          "question": "Why is my verification not processing?",
+          "answer": "This may happen due to incomplete details, incorrect documents, or temporary server issues."
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Verification Errors",
+      "questions": [
+        {
+          "question": "Why did my verification fail?",
+          "answer": "Verification may fail due to invalid documents, mismatched information, or poor image quality."
+        },
+        {
+          "question": "Will credits be deducted if verification fails?",
+          "answer": "No, credits are usually not deducted if verification fails due to system or validation errors."
+        },
+        {
+          "question": "What should I do if verification keeps failing?",
+          "answer": "Ensure your documents are clear and valid. If the issue persists, contact support for assistance."
+        }
+      ]
+    },
+    {
+      "sectionTitle": "Verification Results",
+      "questions": [
+        {
+          "question": "Where can I see my verification results?",
+          "answer": "You can view your verification results in the dashboard under the 'Verification Status' section."
+        },
+        {
+          "question": "Can I download verification data?",
+          "answer": "Yes, you can download your verification report from the results section after completion."
+        }
+      ]
+    }
+  ]
+}

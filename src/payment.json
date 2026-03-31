@@ -1,0 +1,20 @@
+[
+    {
+        "ID": 1,
+        "image":"UPI",
+        "name":"UPI",
+        "details":"Pay via any UPI app"
+    },
+    {
+        "ID":2,
+        "image":"Credit_card",
+        "name":"Credit Card",
+        "details":"Visa, MasterCrad, Rupay"
+    },
+    {
+        "ID":3,
+        "image":"Debit_card",
+        "name":"Debit Card",
+        "details":"Direct Bank Payment"
+    }
+]
